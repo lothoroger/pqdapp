@@ -1,0 +1,33 @@
+formikBag
+  dirty: bool
+  errors: {}
+  handleBlur: ƒ (eventOrPath)
+  handleChange: ƒ (eventOrPath)
+  handleReset: ƒ ()
+  handleSubmit: ƒ (e)
+  initialValues: {}
+  isSubmitting: bool
+  isValid: bool
+  isValidating: bool
+  registerField: ƒ (name, Comp)
+  resetForm: ƒ (nextValues)
+  setError: ƒ (error)
+  setErrors: ƒ (errors)
+  setFieldError: ƒ (field, message)
+  setFieldTouched: ƒ (field, touched, shouldValidate)
+  setFieldValue: ƒ (field, value, shouldValidate)
+  setformikState: ƒ (s, callback)
+  setStatus: ƒ (status)
+  setSubmitting: ƒ (isSubmitting)
+  setTouched: ƒ (touched)
+  setValues: ƒ (values)
+  status: string
+  submitCount: number
+  submitForm: ƒ ()
+  touched: {}
+  unregisterField: ƒ (name)
+  validateField: ƒ (field)
+  validateForm: ƒ (values)
+  validateOnBlur: bool
+  validateOnChange: bool
+  values: {}
